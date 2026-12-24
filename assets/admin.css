@@ -1,0 +1,53 @@
+/* Only what the shared interface does not have: the preview and the things to decide. */
+.openplug-consent-preview { margin: 0 0 16px; border: 1px solid var(--op-line); border-radius: var(--op-round); background: var(--op-paper); overflow: hidden; }
+.openplug-consent-preview > p { margin: 0; padding: 8px 16px; }
+.openplug-consent-preview-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; padding: 12px 16px; }
+.openplug-consent-screen { position: relative; height: 380px; border-block: 1px solid var(--op-line); background: var(--op-off-tint); overflow: hidden; }
+.openplug-consent-screen iframe { position: absolute; top: 0; left: 50%; border: 0; background: #fff; transform-origin: 0 0; }
+.openplug-consent-found { display: flex; flex-wrap: wrap; gap: 8px 16px; margin: 0 0 16px; }
+.openplug-consent-found li { margin: 0; }
+.openplug .openplug-consent-ask { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 8px 16px; margin: 0; padding: 12px 0; border-top: 1px solid var(--op-line); overflow-wrap: anywhere; }
+.openplug-consent-ask p, .openplug-consent-ask p.openplug-from { margin: 2px 0 0; color: var(--op-soft); }
+.openplug .openplug-consent-ask select { min-width: 150px; }
+.openplug-consent-meanings { margin: 0; }
+.openplug-consent-meanings ul { margin: 8px 0 0 16px; list-style: disc; }
+.openplug-step .openplug-consent-meanings { padding: 12px 0; border-top: 1px solid var(--op-line); }
+.openplug-consent-looking .button { margin-inline-start: 8px; }
+.openplug-step h3 { margin: 16px 0 8px; font-size: 14px; }
+.openplug-step .openplug-visitor { margin-top: 16px; }
+.openplug-consent-pages select { max-width: 100%; margin: 8px 0; }
+.openplug-consent-rules { margin: 16px 0 12px; padding: 16px 24px; border-radius: var(--op-round); background: var(--op-ground); }
+.openplug-consent-rules ul { margin: 8px 0 0 16px; list-style: disc; }
+.openplug-consent-rules li:last-child { margin-bottom: 0; }
+.openplug-consent-unsure { margin: 0; }
+.openplug .openplug-consent-unsure li { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 12px 24px; margin: 0; padding: 16px 24px; border-top: 1px solid var(--op-line); }
+.openplug-consent-unsure p { max-width: 70ch; margin: 2px 0 0; color: var(--op-soft); overflow-wrap: anywhere; }
+.openplug-consent-settle { display: flex; flex-wrap: wrap; gap: 8px; }
+.openplug-consent-settle .openplug-tag { line-height: 1.4; }
+.openplug-consent-numbers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 24px 32px; }
+.openplug-consent-numbers h3 { margin: 0 0 8px; font-size: 14px; }
+.openplug .openplug-consent-share { margin: 0; }
+.openplug .openplug-consent-share li { display: grid; grid-template-columns: minmax(0, 150px) minmax(0, 1fr) 48px; align-items: center; gap: 12px; margin: 0; padding: 8px 0; }
+.openplug-consent-share strong { text-align: end; }
+.openplug-consent-bar { height: 10px; border-radius: 4px; background: var(--op-off-tint); overflow: hidden; }
+.openplug-consent-bar i { display: block; height: 100%; border-radius: 4px; background: var(--op-accent); }
+.openplug-consent-proof th { width: 180px; font-weight: 600; }
+.openplug-consent-proof td { overflow-wrap: anywhere; }
+.openplug-consent-said { max-width: 75ch; }
+.openplug-consent-said ul { margin: 8px 0 12px 16px; list-style: disc; }
+@media print {
+	#adminmenumain, #wpadminbar, #wpfooter, .openplug-top, .openplug .button { display: none; }
+	#wpcontent { margin: 0; }
+}
+@media (max-width: 1100px) {
+	.openplug .openplug-consent-unsure li { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 782px) {
+	.openplug .openplug-consent-unsure li { padding: 16px; }
+	.openplug .openplug-consent-ask { grid-template-columns: minmax(0, 1fr); }
+	.openplug-consent-screen { height: 440px; }
+	.openplug .openplug-choices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.openplug .openplug-choice { padding: 8px 12px; }
+	/* No boxes to choose rows from in these lists. */
+	.openplug .wp-list-table.striped > tbody > tr:not(.no-items):not(:has(> .check-column)) { padding-left: 16px; }
+}
