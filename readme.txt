@@ -4,7 +4,7 @@ Tags: cookie banner, consent, gdpr
 Requires at least: 6.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.1.0
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -84,6 +84,9 @@ None, unless you turn on “Show the picture of each YouTube and Vimeo video”.
 * Vimeo (vimeo.com and i.vimeocdn.com). It receives the same. [Terms](https://vimeo.com/terms), [privacy](https://vimeo.com/privacy).
 
 == Changelog ==
+
+= 1.1.0 =
+* From openplugwp.com: new versions show in Dashboard, Updates, and install with a click. Each one is signed, and one that is not ours is refused.
 
 = 1.0.1 =
 * Ready for the WordPress.org directory: the actions for AI tools are offered only where WordPress knows them.

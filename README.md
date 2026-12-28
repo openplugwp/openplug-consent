@@ -59,8 +59,9 @@ Without git: **Code → Download ZIP**, unzip it, rename the folder to `openplug
 - The words of each banner that was shown, as long as a choice speaks of it.
 - What the last scan and the last check found: services, addresses and names of cookies, never their content.
 - Two database tables and nine options.
-- It contacts no other server, unless you ask for the pictures of the videos: then your server asks YouTube (i.ytimg.com) or Vimeo (vimeo.com, i.vimeocdn.com) for each one, once, and keeps it in `uploads/openplug-consent`. They learn the address of your server and which video it is. The scan and the weekly check open only the pages of your own site.
+- For its work it contacts no other server, unless you ask for the pictures of the videos: then your server asks YouTube (i.ytimg.com) or Vimeo (vimeo.com, i.vimeocdn.com) for each one, once, and keeps it in `uploads/openplug-consent`. They learn the address of your server and which video it is. The scan and the weekly check open only the pages of your own site.
 - Deleting the plugin removes all of this. The cookie page is yours and stays: delete it, or take the two codes out of it.
+- The copy from openplugwp.com asks our site for the list of the new versions, when WordPress looks for its own. The list is the same for everybody: the question does not say which site asks, nor which plugins it has. `add_filter( 'openplug_updates', '__return_false' );` turns it off.
 
 ## What it leaves out
 
